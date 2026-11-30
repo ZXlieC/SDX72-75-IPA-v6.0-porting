@@ -1,0 +1,104 @@
+        002b6568 80              undefined1 0x1280 ofst_start
+        002b656c 88 12 00 00     udf        0x1288 v4_flt_hash_ofst
+        002b6570 c0 00 00 00     udf        0xc0 v4_flt_hash_size
+        002b6574 00              ??         0x0 v4_flt_hash_size_ddr
+        002b6578 50 13 00 00     udf        0x1350 v4_flt_nhash_ofst
+        002b657c c0 00 00 00     udf        0xc0 v4_flt_nhash_size
+        002b6580 00 40 00 00     udf        0x4000 v4_flt_nhash_size_ddr
+        002b6584 18 14 00 00     udf        0x1418 v6_flt_hash_ofst
+        002b6588 c0 00 00 00     udf        0xc0 v6_flt_hash_size
+        002b658c 00              ??         0x0 v6_flt_hash_size_ddr
+        002b6590 e0 14 00 00     udf        0x14e0 v6_flt_nhash_ofst
+        002b6594 c0 00 00 00     udf        0xc0 v6_flt_nhash_size
+        002b6598 00 40 00 00     udf        0x4000 v6_flt_nhash_size_ddr
+        002b659c 1f 00 00 00     udf        0x1f v4_rt_num_index
+        002b65a0 00 00 00 00     udf        0x0 v4_modem_rt_index_lo
+        002b65a4 0f 00 00 00     udf        0xf v4_modem_rt_index_hi
+        002b65a8 10 00 00 00     udf        0x10 v4_apps_rt_index_lo
+        002b65ac 1e 00 00 00     udf        0x1e v4_apps_rt_index_hi
+        002b65b0 a8 15 00 00     udf        0x15a8 v4_rt_hash_ofst
+        002b65b4 f8 00 00 00     udf        0xf8 v4_rt_hash_size
+        002b65b8 00              ??         0x0
+        002b65bc a8 16 00 00     udf        0x16a8 v4_rt_nhash_ofst
+        002b65c0 f8 00 00 00     udf        0xf8 v4_rt_nhash_size
+        002b65c4 00 40 00 00     udf        0x4000 v4_rt_nhash_size_ddr
+        002b65c8 1f 00 00 00     udf        0x1f v6_rt_num_index
+        002b65cc 00 00 00 00     udf        0x0 v6_modem_rt_index_lo
+        002b65d0 0f 00 00 00     udf        0xf v6_modem_rt_index_hi
+        002b65d4 10 00 00 00     udf        0x10 v6_apps_rt_index_lo
+        002b65d8 1e 00 00 00     udf        0x1e v6_apps_rt_index_hi
+        002b65dc a8 17 00 00     udf        0x17a8 v6_rt_hash_ofst
+        002b65e0 f8 00 00 00     udf        0xf8 v6_rt_hash_size
+        002b65e4 00              ??         0x0
+        002b65e8 a8 18 00 00     udf        0x18a8 v6_rt_nhash_ofst
+        002b65ec f8 00 00 00     udf        0xf8 v6_rt_nhash_size
+        002b65f0 00 40 00 00     udf        0x4000 v6_rt_nhash_size_ddr
+        002b65f4 a8 1a 00 00     udf        0x1aa8 modem_hdr_ofst
+        002b65f8 40 02 00 00     udf        0x240 modem_hdr_size
+        002b65fc e8 1c 00 00     udf        0x1ce8 apps_hdr_ofst
+        002b6600 bf 05 00 00     udf        0x5bf apps_hdr_size
+        002b6604 ff 07 00 00     udf        0x7ff apps_hdr_size_ddr
+        002b6608 a8 22 00 00     udf        0x22a8
+        002b660c 54 13 00 00     udf        0x1354
+        002b6610 00 36 00 00     udf        0x3600 modem_hdr_proc_ctx_ofst
+        002b6614 20 0b 00 00     udf        0xb20 modem_hdr_proc_ctx_size
+        002b6618 20 41 00 00     udf        0x4120 apps_hdr_proc_ctx_ofst
+        002b661c c0 22 00 00     udf        0x22c0 apps_hdr_proc_ctx_size
+        002b6620 e0 3f 00 00     udf        0x3fe0 apps_hdr_proc_ctx_size_ddr
+        002b6624 e0 a0 00 00     udf        0xa0e0 nat_tbl_ofst
+        002b6628 00 87 00 00     udf        0x8700 nat_tbl_size
+        002b662c 00 00 00 00     udf        0x0 modem_comp_decomp_ofst
+        002b6630 00 00 00 00     udf        0x0 modem_comp_decomp_size
+        002b6634 98 93 00 00     udf        0x9398 modem_ofst
+        002b6638 48 0d 00 00     udf        0xd48 modem_size
+        002b663c 00 00 00 00     udf        0x0 apps_v4_flt_hash_ofst
+        002b6640 00 00 00 00     udf        0x0 apps_v4_flt_hash_size
+        002b6646 01              ??         0x27e8 apps_v4_flt_nhash_ofst
+        002b6648 00 03 00 00     udf        0x300 apps_v4_flt_nhash_size
+        002b664c 00 00 00 00     udf        0x0  apps_v6_flt_hash_ofst
+        002b6650 00 00 00 00     udf        0x0 apps_v6_flt_hash_size
+        002b6655 2a              ??         0x2ae8 apps_v6_flt_nhash_ofst
+        002b6658 00 03 00 00     udf        0x300 apps_v6_flt_nhash_size
+        002b665c 80 10 00 00     udf        0x1080 uc_info_ofst
+        002b6660 00 02 00 00     udf        0x200 uc_info_size
+        002b6665 44              ??         0x9044 end_ofst
+        002b6668 00 00 00 00     udf        0x0 apps_v4_rt_hash_ofst
+        002b666c 00 00 00 00     udf        0x0 apps_v4_rt_hash_size
+        002b6671 2d              ??         0x2de8 apps_v4_rt_nhash_ofst
+        002b6674 00 03 00 00     udf        0x300 apps_v4_rt_nhash_size
+        002b6678 00 00 00 00     udf        0x0 apps_v6_rt_hash_ofst
+        002b667c 00 00 00 00     udf        0x0 apps_v6_rt_hash_size
+        002b6681 30              ??         0x30e8 apps_v6_rt_nhash_ofst
+        002b6684 00 03 00 00     udf        0x300 apps_v6_rt_nhash_size
+        002b6688 00 00 00 00     udf        0x0 uc_descriptor_ram_ofst
+        002b668c 00 10 00 00     udf        0x1000 uc_descriptor_ram_size
+        002b6690 a8 19 00 00     udf        0x19a8 pdn_config_ofst
+        002b6694 00 01 00 00     udf        0x100 pdn_config_size
+        002b6698 e8 63 00 00     udf        0x63e8 stats_quota_q6_ofst
+        002b669c 60 00 00 00     udf        0x60 stats_quota_q6_size
+        002b66a0 48 64 00 00     udf        0x6448 stats_quota_ap_ofst
+        002b66a4 60 00 00 00     udf        0x60 stats_quota_ap_size
+        002b66a8 a8 64 00 00     udf        0x64a8 stats_tethering_ofst
+        002b66ac 90 00 00 00     udf        0x90 stats_tethering_size
+        002b66b0 38 65 00 00     udf        0x6538
+        002b66b4 b0 07 00 00     udf        0x7b0
+        002b66b8 e8 6c 00 00     udf        0x6ce8 stats_fnr_ofst
+        002b66bc 80 26 00 00     udf        0x2680 stats_fnr_size
+        002b66c0 00 10 00 00     udf        0x1000 uc_ofst
+        002b66c4 80 00 00 00     udf        0x80 uc_size
+        002b66c8 00 00 00 00     udf        0x0
+        002b66cc 00 00 00 00     udf        0x0
+        002b66d0 00 00 00 00     udf        0x0
+        002b66d4 00 00 00 00     udf        0x0
+        002b66d8 00 00 00 00     udf        0x0
+        002b66dc 00 00 00 00     udf        0x0
+        002b66e0 00 00 00 00     udf        0x0
+        002b66e4 00 00 00 00     udf        0x0
+        002b66e8 68 93 00 00     udf        0x9368 stats_flt_v6_ofst
+        002b66ec 20 00 00 00     udf        0x20 stats_flt_v6_size
+        002b66f0 00 00 00 00     udf        0x0 stats_rt_v4_ofst
+        002b66f4 00 00 00 00     udf        0x0 stats_rt_v4_size
+        002b66f8 e8              ??         0x33e8 stats_rt_v6_ofst
+        002b66fc 90 02 00 00     udf        0x290 stats_rt_v6_size
+        002b6700 78              ??         0x3678 stats_drop_ofst
+        002b6704 18 0e 00 00     udf        0xe18 stats_drop_size

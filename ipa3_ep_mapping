@@ -1,0 +1,48 @@
+        003887c0 01 00 00 00     udf        0x1 valid
+        003887c4 00 00 00 00     udf        0x0 group_num
+        003887c8 01 00 00 00     udf        0x1 support_flt
+        003887cc 04 00 00 00     udf        0x4 sequencer_type
+        003887d0 00 00 00 00     udf        0x0 qmb_master_sel
+        003887d4 03 00 00 00     udf        0x3 ipa_ep_num
+        003887d8 07 00 00 00     udf        0x7 ipa_gsi_chan_num
+        003887dc 08 00 00 00     udf        0x8 ipa_if_tlv
+        003887e0 10 00 00 00     udf        0x10 ipa_if_aos
+        003887e4 00 00 00 00     udf        0x0 ee
+        003887e8 02 00 00 00     udf        0x2 prefetch_mode
+        003887ec 03 00 00 00     udf        0x3 prefetch_threshold
+        003887f0 ff 00 00 00     udf        0xff tx_instance
+
+[IPA_5_5][IPA_CLIENT_TEST1_PROD] = {
+			true, IPA_v5_5_GROUP_UL,
+			true,
+			IPA_DPS_HPS_SEQ_TYPE_2ND_PKT_PROCESS_PASS_NO_DEC_UCP,
+			QMB_MASTER_SELECT_DDR,
+			{ 3, 7, 8, 16, IPA_EE_AP, GSI_SMART_PRE_FETCH, 3 },
+			IPA_TX_INSTANCE_NA },
+
+
+        003887f4 01 00 00 00     udf        0x1 valid
+        003887f8 01 00 00 00     udf        0x1 group_num
+        003887fc 00 00 00 00     udf        0x0 support_flt
+        00388800 ff              ??         FFh }
+        00388801 ff              ??         FFh } sequencer_type
+        00388802 ff              ??         FFh }
+        00388803 ff              ??         FFh }
+        00388804 00 00 00 00     udf        0x0 qmb_master_sel
+        00388808 1e 00 00 00     udf        0x1e ipa_ep_num
+        0038880c 18 00 00 00     udf        0x18 ipa_gsi_chan_num
+        00388810 09 00 00 00     udf        0x9 ipa_if_tlv
+        00388814 09 00 00 00     udf        0x9 ipa_if_aos
+        00388818 00 00 00 00     udf        0x0 ee
+        0038881c 02 00 00 00     udf        0x2 prefetch_mode
+        00388820 03 00 00 00     udf        0x3 prefetch_threshold
+        00388824 01 00 00 00     udf        0x1 tx_instance
+
+
+[IPA_5_0][IPA_CLIENT_ETHERNET2_CONS] = {
+			true,   IPA_v5_0_GROUP_DL,
+			false,
+			IPA_DPS_HPS_SEQ_TYPE_INVALID,
+			QMB_MASTER_SELECT_DDR,
+			{ 30, 24, 9 , 9 , IPA_EE_AP, GSI_SMART_PRE_FETCH, 3},
+			IPA_TX_INSTANCE_DL },
